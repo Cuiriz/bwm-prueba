@@ -1,7 +1,7 @@
 /* BWM · © AECS · Siempre pide la versión nueva; solo si no hay red abre la última guardada.
    Guarda la página y las librerías públicas de apps/. No guarda datos ni llamadas a la base. */
 const C="bwm-pagina";
-const LIB=["capacitor.js","jspdf.plugin.autotable.min.js","jspdf.umd.min.js","jszip.min.js","xlsx-style.js","xlsx.bundle.js","xlsx.full.min.js","zxing.min.js"].map(x=>"apps/"+x).concat("manifest.webmanifest","icons/bwm-192.png");
+const LIB=["capacitor.js","jspdf.plugin.autotable.min.js","jspdf.umd.min.js","jszip.min.js","xlsx-style.js","xlsx.bundle.js","xlsx.full.min.js","zxing.min.js","zxing_reader.js","zxing_reader.wasm"].map(x=>"apps/"+x).concat("manifest.webmanifest","icons/bwm-192.png");
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>Promise.all(["./",...LIB].map(u=>c.add(new Request(u,{cache:"no-store"})).catch(()=>{})))))});
 self.addEventListener("activate",e=>e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch",e=>{
