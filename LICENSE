@@ -1,0 +1,11 @@
+BWM · Bimbo Warehouse Management
+Copyright (c) 2026 Aarón Ezequiel Cuiriz Saucedo (AECS / CUIRIZ). Todos los derechos reservados.
+
+Este código se publica solo para que el panel funcione. Que se pueda ver no da permiso de copiarlo,
+modificarlo, distribuirlo, venderlo, usarlo en otro sistema ni usarlo para entrenar o alimentar
+modelos de inteligencia artificial. Todo uso distinto requiere permiso escrito del titular.
+
+Las librerías de terceros incluidas (SheetJS, xlsx-js-style, jsPDF, JSZip, ZXing, zxing-cpp, qrcode y
+Capacitor) pertenecen a sus autores y conservan sus propias licencias.
+
+"Bimbo" y las marcas de sus productos pertenecen a sus titulares. Esta licencia no otorga derechos sobre ellas.

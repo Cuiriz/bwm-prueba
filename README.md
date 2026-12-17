@@ -1,6 +1,5 @@
-# BWM · Bimbo Warehouse Management
+# BWM
 
-Panel web de despacho y almacén (© AECS). Esta página es solo la pantalla:
-los datos viven en una base privada y solo se ven entrando con usuario y contraseña.
+Panel web de despacho y almacén. © 2026 AECS / Cuiriz. Todos los derechos reservados; ver LICENSE.
 
-- `/` — panel BWM 3.0 (entrar con usuario)
+Aquí solo está la pantalla. Los datos viven en una base privada y solo se ven con una cuenta aprobada.
