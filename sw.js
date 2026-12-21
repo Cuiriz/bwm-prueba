@@ -13,3 +13,6 @@ self.addEventListener("fetch",e=>{
     try{const red=fetch(r.url,{cache:"no-store"}).then(x=>{if(x.ok)e.waitUntil(c.put(base,x.clone()));return x});red.catch(()=>{});
       const g=await c.match(base);return g?await Promise.race([red,new Promise(ok=>setTimeout(()=>ok(g),6000))]):await red}
     catch(err){const g=await c.match(base);if(g)return g;throw err}})())});
+/* tocar la notificación del chat abre BWM (o lo trae al frente) */
+self.addEventListener("notificationclick",e=>{e.notification.close();e.waitUntil((async()=>{const l=await self.clients.matchAll({type:"window",includeUncontrolled:true});
+  for(const c of l){if("focus" in c){try{c.postMessage({bwm:"chat"})}catch(x){}return c.focus()}}return self.clients.openWindow(self.registration.scope+"#chat")})())});
